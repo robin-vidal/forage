@@ -1,0 +1,8 @@
+{
+  "tags": [
+    {"id": "user/-/state/com.google/starred"},
+    {"id": "user/-/label/Tech", "type": "folder"},
+    {"id": "user/-/label/Science & Nature", "type": "folder"},
+    {"id": "user/-/label/rust", "type": "tag"}
+  ]
+}

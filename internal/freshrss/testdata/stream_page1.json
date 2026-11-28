@@ -1,0 +1,29 @@
+{
+  "id": "user/-/state/com.google/reading-list",
+  "updated": 1764316800,
+  "items": [
+    {
+      "id": "tag:google.com,2005:reader/item/0006441d1a4c1f7a",
+      "crawlTimeMsec": "1764316800000",
+      "timestampUsec": "1764316800000000",
+      "published": 1764316700,
+      "title": "Go 1.27 released",
+      "summary": {"content": "<p>The Go team is <b>happy</b> to announce Go 1.27.</p>"},
+      "alternate": [{"href": "https://go.dev/blog/go1.27"}],
+      "categories": [
+        "user/-/state/com.google/reading-list",
+        "user/-/label/Tech"
+      ],
+      "origin": {"streamId": "feed/1", "title": "The Go Blog", "htmlUrl": "https://go.dev/blog"}
+    },
+    {
+      "id": "tag:google.com,2005:reader/item/0006441d1a4c1f7b",
+      "published": 1764316600,
+      "title": "No alternate, no label",
+      "summary": {"content": ""},
+      "categories": ["user/-/state/com.google/reading-list"],
+      "origin": {"title": "Misc"}
+    }
+  ],
+  "continuation": "1764316600000000"
+}

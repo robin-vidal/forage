@@ -1,0 +1,14 @@
+{
+  "id": "user/-/state/com.google/reading-list",
+  "items": [
+    {
+      "id": "tag:google.com,2005:reader/item/0006441d1a4c1f7c",
+      "published": 1764316500,
+      "title": "Coral reefs",
+      "summary": {"content": "<p>Short teaser.</p>"},
+      "alternate": [{"href": "https://example.org/coral"}],
+      "categories": ["user/-/label/Science & Nature", "user/-/state/com.google/read"],
+      "origin": {"title": "Nature News"}
+    }
+  ]
+}
