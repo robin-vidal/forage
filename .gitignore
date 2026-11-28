@@ -1,0 +1,14 @@
+# Binaries
+/forage
+*.exe
+*.test
+*.out
+
+# Env
+.env
+.env.*
+
+# OS / editors
+.DS_Store
+.idea/
+.vscode/
