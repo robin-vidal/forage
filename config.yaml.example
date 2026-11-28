@@ -1,0 +1,5 @@
+freshrss:
+  url: https://rss.example.com
+  user: alice
+database: forage.db
+# The API password is read from FORAGE_FRESHRSS_PASSWORD.
